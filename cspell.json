@@ -2,7 +2,8 @@
   "import": ["@cspell/dict-lorem-ipsum/cspell-ext.json"],
   "caseSensitive": false,
   "dictionaries": ["custom-dictionary"],
-  "dictionaryDefinitions": [ // 自已的字典
+  "dictionaryDefinitions": [
+    // 自已的字典
     {
       "name": "custom-dictionary",
       "path": "./.cspell/custom-dictionary.txt",
@@ -29,5 +30,5 @@
     ".prettierignore",
     "cspell.json",
     "commitlint.config.js"
-  ],
+  ]
 }
